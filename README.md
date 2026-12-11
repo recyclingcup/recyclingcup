@@ -8,7 +8,7 @@
 　<table border="0" align="center" style="margin-bottom 20" style="margin-right 2">
     <tr align="center"></tr>
       <th>
-        <a href="https://nastymajesty.atabook.org/">新book</a>　
+        <a href="https://thenickelsamurai.atabook.org/">新book</a>　
         <a href="https://twocaledoniantwins.straw.page/">strawp</a>　
         <a href="https://prns.cc/zyumc">prns.cc</a>
       </th>
