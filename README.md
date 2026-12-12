@@ -9,7 +9,7 @@
     <tr align="center"></tr>
       <th>
         <a href="https://thenickelsamurai.atabook.org/">新book</a>　
-        <a href="https://twocaledoniantwins.straw.page/">strawp</a>　
+        <a href="https://refreshinglikeaspringbreeze.straw.page">strawp</a>　
         <a href="https://prns.cc/zyumc">prns.cc</a>
       </th>
     </table>
