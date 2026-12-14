@@ -27,3 +27,5 @@
  
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Lora&duration=1&pause=1000&color=F7E9E9FF&width=800&lines=%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80ty+%40+title-town+%2C+%40+pt-walk-of-fame+!" alt="Typing SVG" /></a>
 
+also on @pt-fandom and @pt-everypony
+
